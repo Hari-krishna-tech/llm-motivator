@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+ckpt/*.pt
+data/vocab.json
+data/train.txt
+data/val.txt
+data/train.bin
+data/val.bin
+data/chat_train.txt
+data/chat_val.txt
+data/chat_train.bin
+data/chat_val.bin
+data/chat_meta.json
+data/chat_tokenizer.json
+data/raw/
+ckpt/*.log
