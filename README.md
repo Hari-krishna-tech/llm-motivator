@@ -76,6 +76,14 @@ The original char-level model (`ckpt/best.pt`) still exists for open-ended motiv
 .venv/bin/python src/sample.py --prompt "Keep going,"
 ```
 
+## Model weights
+
+`ckpt/chat_best.pt` (~39 MB) is committed so a fresh clone can run `src/server.py` and `src/chat.py` without retraining. `ckpt/last.pt` and the base `ckpt/best.pt` remain ignored build artifacts.
+
+The coach checkpoint is committed directly because it is under GitHub's 100 MB file limit and keeps setup dependency-free. If the repo starts carrying several checkpoints, move them to Git LFS or GitHub Releases.
+
+A retrain reproduces the setup but not necessarily bit-identical weights (MPS and library versions).
+
 ## Files
 
 ```
