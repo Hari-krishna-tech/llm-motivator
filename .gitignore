@@ -2,6 +2,7 @@
 __pycache__/
 *.pyc
 ckpt/*.pt
+!ckpt/chat_best.pt
 data/vocab.json
 data/train.txt
 data/val.txt
